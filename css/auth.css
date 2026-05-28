@@ -1,0 +1,169 @@
+/* CSS chung cho cả đăng nhập và đăng ký */
+.auth-container {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #fff9e6;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(233, 150, 30, 0.2);
+    border: 2px solid #ffcc00;
+    position: relative;
+    overflow: hidden;
+}
+
+.auth-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 150px;
+    height: 150px;
+    background-image: url('../images/fried-food.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    opacity: 0.1;
+    z-index: 0;
+}
+
+.auth-container h2 {
+    color: #e67e22;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.auth-container h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: linear-gradient(to right, #f1c40f, #e67e22);
+    margin: 10px auto;
+    border-radius: 3px;
+}
+
+.auth-form {
+    position: relative;
+    z-index: 1;
+}
+
+.auth-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #d35400;
+    font-weight: bold;
+}
+
+.auth-form input {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: 2px solid #f1c40f;
+    border-radius: 8px;
+    background-color: #fffdf5;
+    font-size: 16px;
+    transition: all 0.3s;
+}
+
+.auth-form input:focus {
+    border-color: #e67e22;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(230, 126, 34, 0.2);
+}
+
+.auth-form button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(to right, #f39c12, #e67e22);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.auth-form button:hover {
+    background: linear-gradient(to right, #e67e22, #d35400);
+    transform: translateY(-2px);
+}
+
+.auth-links {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.auth-links a {
+    color: #e67e22;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.auth-links a:hover {
+    color: #d35400;
+    text-decoration: underline;
+}
+
+.message {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.error-message {
+    background-color: #ffebee;
+    border-left: 4px solid #e74c3c;
+    color: #c0392b;
+}
+
+.success-message {
+    background-color: #e8f5e9;
+    border-left: 4px solid #2ecc71;
+    color: #27ae60;
+}
+
+/* Hiệu ứng nền */
+body {
+    background-color: #fff5e6;
+    background-image: url('../images/fried-pattern.png');
+    background-size: 300px;
+    background-attachment: fixed;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .auth-container {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+
+
+
+/* Thêm vào file auth.css */
+.remember-me {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    flex-direction: row;
+}
+
+.remember-me input {
+    width: auto;
+    margin-right: 10px;
+    margin-bottom: 0;
+}
+
+.remember-me label {
+    margin-bottom: 0;
+    color: #f5b000;
+    font-weight: normal;
+}

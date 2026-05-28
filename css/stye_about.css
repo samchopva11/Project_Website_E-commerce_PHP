@@ -1,0 +1,19 @@
+/* RESET & BASE STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.about-container{
+    max-width: 1000px; 
+    max-height: fit-content;
+    margin: auto; 
+    padding: 50px 20px;
+}
